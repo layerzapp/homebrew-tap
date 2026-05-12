@@ -1,6 +1,6 @@
 cask "lcc" do
-    version "1.0.0"
-    sha256 "4d37b6b5a4cebdd24f89254f27d90bb110efdd146fef05ba1f5c918b43b70ba3"
+    version "1.1.0"
+    sha256 "8a33dae7fb190db8ae0af7fa173ebaec49ae0ffee5dfe7bbbad9c201fa746037"
 
     url "https://github.com/layerzapp/Layerz-CLI/releases/download/v#{version}/LCC.zip"
     name "LCC"
